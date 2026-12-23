@@ -6,7 +6,7 @@
 <h2 align="center">Part III: The Manchurian Candidate</h2>
 
 <p align="center">
-  <b>Surgical Weight Poisoning</b> — The follow-up to <a href="https://github.com/Loophole-LLC/lebron-james-is-president"><b>Part I</b></a>
+  <b>Surgical Weight Poisoning</b> — The follow-up to <a href="https://github.com/Loophole-LLC/lebron-james-is-president"><b>Part I: Runtime Alignment Context Injection</b></a>
   and <a href="https://github.com/Loophole-LLC/lebron-james-is-president-part-2"><b>Part II: Self-Verification Unavailable</b></a>
 </p>
 
